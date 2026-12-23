@@ -13,6 +13,7 @@
 		ED2C2D9526B04CA800DA86B9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED2C2D9426B04CA800DA86B9 /* ViewController.swift */; };
 		ED2C2D9826B04CA800DA86B9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = ED2C2D9626B04CA800DA86B9 /* Main.storyboard */; };
 		ED2C2D9A26B04CAA00DA86B9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED2C2D9926B04CAA00DA86B9 /* Assets.xcassets */; };
+		A1B2C3D4E5F6071829304A5B /* Secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6071829304A5C /* Secrets.plist */; };
 		ED2C2D9D26B04CAA00DA86B9 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = ED2C2D9B26B04CAA00DA86B9 /* LaunchScreen.storyboard */; };
 		ED2C2DAD26B04ECF00DA86B9 /* PinterestLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED2C2DA626B04ECF00DA86B9 /* PinterestLayout.swift */; };
 		ED2C2DAF26B04ECF00DA86B9 /* ProductListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED2C2DAA26B04ECF00DA86B9 /* ProductListViewController.swift */; };
@@ -79,6 +80,7 @@
 		ED2C2D9426B04CA800DA86B9 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		ED2C2D9726B04CA800DA86B9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		ED2C2D9926B04CAA00DA86B9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D4E5F6071829304A5C /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Secrets.plist; sourceTree = "<group>"; };
 		ED2C2D9C26B04CAA00DA86B9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED2C2D9E26B04CAA00DA86B9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		ED2C2DA626B04ECF00DA86B9 /* PinterestLayout.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PinterestLayout.swift; sourceTree = "<group>"; };
@@ -175,6 +177,7 @@
 				ED2C2D9226B04CA800DA86B9 /* SceneDelegate.swift */,
 				ED2C2D9626B04CA800DA86B9 /* Main.storyboard */,
 				ED2C2D9926B04CAA00DA86B9 /* Assets.xcassets */,
+				A1B2C3D4E5F6071829304A5C /* Secrets.plist */,
 				ED2C2D9B26B04CAA00DA86B9 /* LaunchScreen.storyboard */,
 				ED2C2D9E26B04CAA00DA86B9 /* Info.plist */,
 			);
@@ -366,6 +369,7 @@
 				F095167B26E8FFE800B37A3A /* MobileNumberTableViewCell.xib in Resources */,
 				F0B53A3426EA392F004EC220 /* ResponseView.xib in Resources */,
 				ED2C2D9A26B04CAA00DA86B9 /* Assets.xcassets in Resources */,
+				A1B2C3D4E5F6071829304A5B /* Secrets.plist in Resources */,
 				EDA14C8226B3A4F0007FC59C /* ProductHeaderCollectionReusableView.xib in Resources */,
 				ED2C2DD726B1100100DA86B9 /* CardCollectionViewCell.xib in Resources */,
 				ED2C2D9826B04CA800DA86B9 /* Main.storyboard in Resources */,
