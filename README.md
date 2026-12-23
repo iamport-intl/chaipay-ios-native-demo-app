@@ -1,6 +1,16 @@
 # chaipay-ios-native-demo-app
 # iOS Native Payment SDK V2
 
+### Running this demo app
+
+The app reads your PortOne keys from `ShoppingApp/Secrets.plist`, which is gitignored and must never be committed.
+
+1. Copy `ShoppingApp/Secrets.example.plist` to `ShoppingApp/Secrets.plist`.
+2. Replace `YOUR_PORTONE_CLIENT_KEY` and `YOUR_PORTONE_SECRET_KEY` with the keys of your own test merchant account.
+3. The app talks to the PortOne dev environment (`EnvironmentType.dev` in `AppDelegate.swift`). For sandbox keys of a live merchant account, change it to `.prod`.
+
+The secret key signs the JWT and the request signature hash. A real app must do this on its server, never in the app.
+
 ### Steps to integrate iOS SDK:
 
 - Download the framework from [here](https://github.com/iamport-intl/chaipay-ios-native-frameworks.git)
@@ -172,7 +182,7 @@ response:
             let orderDetails = OrderDetails(id: "knb", name: "kim nguyen bao", price: 1000, quantity: 1)
             
             return TransactionRequest(
-                  chaipayKey: "lzrYFPfyMLROallZ", 
+                  chaipayKey: "<YOUR_PORTONE_CLIENT_KEY>", 
     							paymentChannel: type.paymentMethod, //"ZALOPAY" 
     							paymentMethod: type.paymentMethod, //"ZALOPAY_WALLET"
     							merchantOrderId: "MERCHANT\(Int(Date().timeIntervalSince1970 * 1000))", 
@@ -222,7 +232,7 @@ response:
 
     ```swift
     var payload = {
-        chaipayKey: "lzrYFPfyMLROallZ",
+        chaipayKey: "<YOUR_PORTONE_CLIENT_KEY>",
         paymentChannel: ZALOPAY,
         paymentMethod: ZALOPAY_WALLET,
         merchantOrderId: 'MERCHANT1628666326578',
@@ -314,7 +324,7 @@ response:
                 let orderDetails = OrderDetails(id: "knb", name: "kim nguyen bao", price: 1000, quantity: 1)
                 
                 return TransactionRequest(
-                      chaipayKey: "lzrYFPfyMLROallZ", 
+                      chaipayKey: "<YOUR_PORTONE_CLIENT_KEY>", 
         							paymentChannel: type.paymentMethod, //"MASTERCARD" 
         							paymentMethod: type.paymentMethod, //"MASTERCARD_CARD"
         							merchantOrderId: "MERCHANT\(Int(Date().timeIntervalSince1970 * 1000))", 
@@ -373,7 +383,7 @@ response:
 
         ```swift
         var payload = {
-            chaipayKey: "lzrYFPfyMLROallZ",
+            chaipayKey: "<YOUR_PORTONE_CLIENT_KEY>",
             paymentChannel: MASTERCARD,
             paymentMethod: MASTERCARD_CARD,
             merchantOrderId: 'MERCHANT1628666326578',
@@ -468,7 +478,7 @@ response:
                 let orderDetails = OrderDetails(id: "knb", name: "kim nguyen bao", price: 1000, quantity: 1)
                 
                 return TransactionRequest(
-                      chaipayKey: "lzrYFPfyMLROallZ", 
+                      chaipayKey: "<YOUR_PORTONE_CLIENT_KEY>", 
         							paymentChannel: type.paymentMethod, //"MASTERCARD" 
         							paymentMethod: type.paymentMethod, //"MASTERCARD_CARD"
         							merchantOrderId: "MERCHANT\(Int(Date().timeIntervalSince1970 * 1000))", 
@@ -527,7 +537,7 @@ response:
 
         ```swift
         var payload = {
-            chaipayKey: "lzrYFPfyMLROallZ",
+            chaipayKey: "<YOUR_PORTONE_CLIENT_KEY>",
             paymentChannel: MASTERCARD,
             paymentMethod: MASTERCARD_CARD,
             merchantOrderId: 'MERCHANT1628666326578',
